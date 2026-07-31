@@ -11,14 +11,14 @@ public class Plantas : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Player"))
         {
-            if (Input.GetKeyDown(KeyCode.A))
-            {
-                anim.SetTrigger("cortar");
-            }
-            else
-            {
-                anim.SetTrigger("mexer");
-            }
+            anim.SetTrigger("mexer");
         }
     }
 }
+
+
+
+
+
+
+
