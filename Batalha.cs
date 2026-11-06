@@ -12,12 +12,10 @@ public class Batalha : MonoBehaviour
         {
             // Salva a foto na "mochila" global antes de trocar de cena
             print("começou a batatalha");
-            
-
             Globais.inimigo = meusdados;
             Globais.fotoCenario = meuCenario;
             
-            SceneManager.LoadScene("_Recovery/0");
+            SceneManager.LoadScene("_Recovery/batalha");
         }
     }
 }

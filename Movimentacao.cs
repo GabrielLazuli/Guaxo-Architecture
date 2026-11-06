@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class Movimentacao : MonoBehaviour
 {
@@ -13,7 +12,7 @@ public class Movimentacao : MonoBehaviour
 
     void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();   
+        rb = GetComponent<Rigidbody2D>();
     }
 
 
@@ -29,7 +28,7 @@ public class Movimentacao : MonoBehaviour
         }
 
         // Inputs de movimentação
-        if (Input.GetKey(KeyCode.UpArrow)) { movimento = Vector2.up; Setar_animacao("cima"); cronometro = 0; }
+        if (Input.GetKey(KeyCode.UpArrow)) { movimento = Vector2.up; Setar_animacao("cima");cronometro = 0; }
         else if (Input.GetKey(KeyCode.DownArrow)) { movimento = Vector2.down; Setar_animacao("baixo"); cronometro = 0; }
         else if (Input.GetKey(KeyCode.LeftArrow)) { movimento = Vector2.left; Setar_animacao("esquerda"); cronometro = 0; }
         else if (Input.GetKey(KeyCode.RightArrow)) { movimento = Vector2.right; Setar_animacao("direita"); cronometro = 0; }

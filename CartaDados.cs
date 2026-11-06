@@ -8,6 +8,7 @@ public class CartaDados : ScriptableObject
 {
     [Header("Identidade")]
     public string nome;
+    public Sprite imagem;
     public Classe classe;
     public int custo;
 

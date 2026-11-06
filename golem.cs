@@ -12,16 +12,15 @@ public class golem : MonoBehaviour
     void Update()
     {
         if (alvo == null) return;
-        //estou guardando a distancia entre eles
-        float distancia = Vector2.Distance(transform.position, alvo.position);
 
+        float distancia = Vector2.Distance(transform.position, alvo.position);
 
         if (distancia < 40f)
         {
-            //faz o golem tranfromar a distancia, equivalente a interpolação 
-            transform.position = Vector2.MoveTowards(transform.position, alvo.position, Time.deltaTime * 2);
+            transform.position = Vector2.MoveTowards
+            (transform.position, alvo.position, Time.deltaTime * 2);
+            
             anim.SetBool("andando", true);
-            //print("alvo detectado");
         }
         else
         {

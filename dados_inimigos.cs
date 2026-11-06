@@ -12,7 +12,6 @@ public class DadosInimigo : ScriptableObject
 
     [Header("Stats")]
     public int vidaMaxima = 30;
-    public int ataque     = 2;      // mantido para compatibilidade com ataque legado (tecla A)
 
     [Header("Deck de Cartas")]
     [Tooltip("Arraste aqui os assets CartaDados que este inimigo vai usar na batalha")]

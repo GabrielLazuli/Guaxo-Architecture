@@ -12,5 +12,13 @@ public class GerenciadorDeCena : MonoBehaviour
         {
             foto_cenario.sprite = Globais.fotoCenario;
         }
+        else if (Globais.fotoCenario == null)
+        {
+            Debug.LogWarning("[CENARIO] Nenhum cenário foi recebido do inimigo.");
+        }
+        else
+        {
+            Debug.LogError("[CENARIO] O campo foto_cenario não está configurado na cena de batalha.");
+        }
     }
 }
